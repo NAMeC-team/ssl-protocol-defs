@@ -12,6 +12,8 @@ enum SSL_VPConfigCameraDriver {
     MVIMPACT = 3;
     // Firewire cameras
     DC1394 = 4;
+    // Basler cameras
+    BASLER = 5;
 }
 
 enum SSL_VPConfigCameraWBType {
